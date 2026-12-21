@@ -14,7 +14,7 @@ A source-grounded learning and teaching project covering the supplied Computer A
 - Teach in Egyptian Arabic with concise English exam wording.
 
 ## Current status
-All 56 supplemental MRG pages have been extracted. Primary L05 Computer Buses has now been visually extracted (4/4 pages); see [L05 extraction](02_KNOWLEDGE_BASE/L05_Computer_Buses_Extraction.md) and [PROJECT_STATUS.md](PROJECT_STATUS.md). Remaining primary lectures and Sheet 4 require page-by-page extraction and technical reconciliation before the final editable guide and PDF can be regenerated.
+All 56 supplemental MRG pages have been extracted. Primary L05 and L07 are also extracted (11/31 pages). See [L05 Computer Buses](02_KNOWLEDGE_BASE/L05_Computer_Buses_Extraction.md), [L07 Instruction Cycle](02_KNOWLEDGE_BASE/L07_Instruction_Cycle_Extraction.md), [MRG final pages](02_KNOWLEDGE_BASE/MRG_Pages_49-56_Extraction.md), and [PROJECT_STATUS.md](PROJECT_STATUS.md). Remaining primary lectures and Sheet 4 require page-by-page extraction and technical reconciliation before final editable guide/PDF regeneration.
 
 ## Planned stages
 00 Setup → 01 Supplemental extraction (complete) → 01B Primary lecture extraction → 02 Content architecture → 03 Technical verification → 04 Visual design → 05 Master PDF → 06 QA → 07 Video script → 08 Production.
