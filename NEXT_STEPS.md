@@ -1,25 +1,26 @@
 # Next Steps
 
-## Stage 01 — Knowledge extraction
-1. Finish MRG pages 49–56; pages 1–48 are now visually extracted.
-2. Extract L07 page by page, separating generalized examples from Mano Basic Computer.
-3. Extract L08A and L08B independently.
-4. Extract L09 and its ADD worked example at instruction address 20 / operand address 320.
-5. Extract Control Unit & Instructions, especially opcode/function decoding, timing, and flowchart.
-6. Consolidate Sheet 4 and study-discussion sources.
-7. Keep source tracker current; do not mark full verification complete.
+## Stage 01B — Primary lecture extraction
+1. Extract L05 page by page; validate mux/bus examples and selector table.
+2. Extract L07 page by page; separate generalized architecture examples from Mano Basic Computer.
+3. Extract L08A and L08B independently; reconcile instruction formats, Mano registers and datapath examples.
+4. Extract L09, including its ADD worked example and instruction classes.
+5. Extract Control Unit & Instructions: decoder, SC, timing signals, control logic and complete flowchart.
+6. Reconcile Sheet 4, separate Q3 solution, original diagrams and relevant study discussions.
+7. Update the source tracker after every source; preserve exact page references and identify conflicts.
 
 ## Stage 03 — Technical verification
-- Verify Mano register widths and 4096×16 memory against primary sources.
-- Verify all 25 instructions, opcode decoding, Direct/Indirect path and instruction-cycle flowchart.
-- Verify common-bus mux count, shared select lines, source selection and destination Load controls.
-- Verify SC/timing decoder, control signals, and register-transfer widths.
-- Verify register-reference instruction encodings and operations; all skip conditions must increment PC, not AC.
-- Recheck Q4(b); ADD must assign E <- Cout even when Cout=0.
-- Reconcile four conceptual phases with detailed Mano timing.
+- Verify register widths, memory organization and instruction format against primary sources.
+- Verify all 25 instructions, opcode decoding, Direct/Indirect addressing and instruction-cycle flowchart.
+- Verify common-bus mux count, select lines, source selection, destination Load and memory/ALU controls.
+- Verify SC/timing decoder and control-signal equations.
+- Verify register-reference encodings; skip operations increment PC, not AC.
+- Recalculate Q4(b) independently and preserve ADD's E <- Cout behavior.
+- Validate assembly examples, HLT vs END, assembler directives, two's-complement subtraction and Boolean logic programs.
+- Mark derived examples separately from exact instructor examples.
 
 ## Release gates
-- Do not regenerate final guide until source extraction and technical reconciliation are complete.
-- Deliver editable source and PDF.
+- Do not regenerate final guide until primary-source extraction and technical reconciliation are complete.
+- Deliver both editable source and PDF.
 - Render every page; check Arabic typography, LTR equations, arrow directions, diagrams, clipping and page density.
 - Mark final only after academic and visual QA.
