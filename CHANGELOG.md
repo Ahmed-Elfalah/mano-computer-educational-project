@@ -1,18 +1,20 @@
 # Changelog
 
+## 2026-12-21 — Checkpoint 01.7
+- Completed visual extraction of the final MRG pages 49–56.
+- Added `MRG_Pages_49-56_Extraction.md`: assembly program structure, assembler directives, HLT vs END, hardwired vs microprogrammed CU, sum/subtraction examples, source fields, Direct/Indirect syntax and XOR/XNOR derivation.
+- Added a clearly labelled derived XOR assembly pattern; documented 16-bit CMA behavior and the need to match the course's bit representation.
+- Updated project status: supplemental MRG extraction complete (56/56); primary lecture extraction remains in progress.
+- Updated next steps to focus on the six primary lecture PDFs and Sheet 4.
+
 ## 2026-12-21 — Checkpoint 01.6
-- Extracted MRG pp.21–36 into `MRG_Pages_21-36_Extraction.md`.
-- Documented worked Direct ADD (instruction 20 / operand 320), its microoperations and control table.
-- Recorded 7+12+6 instruction classification, 3:8 opcode decoder, 4:16 timing decoder and SC behavior.
-- Extracted instruction-cycle branch flowchart and Register-Reference instruction encodings.
-- Corrected handwritten Skip-operation errors: SPA/SNA/SZA/SZE increment PC, not AC.
-- Added CMA worked example: 9257h -> 6DA8h.
-- Updated project status and next steps. MRG pages 1–48 visually reviewed; pp.49–56 remain.
+- Extracted MRG pp.21–36: Direct ADD, control table, instruction classification, opcode/timing decoders, SC, cycle flowchart and register-reference instructions.
+- Corrected handwritten skip-operation error: conditional skip increments PC, not AC.
+- Added CMA worked example 9257h -> 6DA8h.
 
 ## 2026-12-21 — Checkpoint 01.5
 - Extracted MRG pp.17–20: bus selection, Load, memory Read/Write and ALU controls.
-- Recorded width-checked PC <- TR(0–11).
-- Flagged exchange example for datapath/timing verification.
+- Recorded width-checked PC <- TR(0–11); flagged exchange example for verification.
 
 ## 2026-12-21 — Checkpoint 01.4
 - Extracted MRG pp.1–12: common bus, Mano memory, final instruction format, four-stage cycle and Direct/Indirect.
