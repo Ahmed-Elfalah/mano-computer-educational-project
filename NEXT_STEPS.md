@@ -1,12 +1,18 @@
 # Next Steps
 
-## Stage 01B — Primary lecture extraction
-1. L05 and L07 are extracted (11/31 pages total).
-2. Extract L08A (3 pages) and L08B (6 pages) independently; reconcile Mano register widths, instruction format and datapath.
-3. Extract L09 (4 pages), including its ADD worked example and instruction classes.
-4. Extract CU (7 pages): opcode decoder, SC, timing signals, control logic and complete flowchart.
-5. Consolidate Sheet 4, separate Q3 solution, original diagrams and study discussions.
-6. Update source tracker after every file; preserve page references and record source conflicts.
+## Immediate source recovery
+1. Reattach the two registered primary PDFs:
+   - L08A: `computer-architecture-lecture-8-2026-10-27-labelled-28d6b5e4.pdf` (3 pages).
+   - L08B: `computer-architecture-lecture-8-2026-11-17-labelled-5dbcd611.pdf` (6 pages).
+2. Resume page-by-page visual extraction and technical reconciliation; preserve each lecture as a separate source.
+3. Then extract L09 (4 pages) and CU (7 pages).
+4. Consolidate Sheet 4, separate Q3 solution, original diagrams and study discussions.
+5. Update source tracker after each file; preserve page references and record conflicts.
+
+## Already extracted
+- L05 Computer Buses: 4/4 pages.
+- L07 Instruction Cycle: 7/7 pages.
+- Supplemental MRG: 56/56 pages.
 
 ## Stage 03 — Technical verification
 - Verify Mano register widths, memory organization and instruction format against primary sources.
@@ -16,7 +22,7 @@
 - Verify register-reference encodings; skip operations increment PC, not AC.
 - Recalculate Q4(b) independently and preserve ADD's E <- Cout behavior.
 - Validate assembler directives, HLT vs END, two's-complement subtraction and Boolean logic programs.
-- Keep the L07 256K×32 generalized example separate from Mano.
+- Keep generalized architectures and 10+30 datapaths distinct from Mano Basic Computer.
 
 ## Release gates
 - Do not regenerate final guide until primary-source extraction and technical reconciliation are complete.
