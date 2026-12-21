@@ -1,31 +1,24 @@
 # Changelog
 
+## 2026-12-21 — Checkpoint 01.8
+- Extracted primary L05 Computer Buses lecture (4/4 pages) into `L05_Computer_Buses_Extraction.md`.
+- Confirmed general common-bus construction: W parallel N×1 muxes; mux count equals bus width, select-line count derives from source-register count.
+- Recorded 3-bit/4-register design (3× 4:1 mux, 2 select lines) and 2-bit/8-register design (2× 8:1 mux, 3 select lines).
+- Clarified shared selector lines and independent destination Load signals.
+- Updated primary-source progress tracker and next steps.
+
 ## 2026-12-21 — Checkpoint 01.7
-- Completed visual extraction of the final MRG pages 49–56.
-- Added `MRG_Pages_49-56_Extraction.md`: assembly program structure, assembler directives, HLT vs END, hardwired vs microprogrammed CU, sum/subtraction examples, source fields, Direct/Indirect syntax and XOR/XNOR derivation.
-- Added a clearly labelled derived XOR assembly pattern; documented 16-bit CMA behavior and the need to match the course's bit representation.
-- Updated project status: supplemental MRG extraction complete (56/56); primary lecture extraction remains in progress.
-- Updated next steps to focus on the six primary lecture PDFs and Sheet 4.
+- Completed visual extraction of MRG pp.49–56.
+- Added assembly structure, directives, HLT vs END, hardwired vs microprogrammed CU, arithmetic examples, program fields and XOR/XNOR derivation.
+- Marked derived XOR assembly pattern as teaching derivation, not verbatim source.
+- MRG extraction is complete (56/56).
 
 ## 2026-12-21 — Checkpoint 01.6
-- Extracted MRG pp.21–36: Direct ADD, control table, instruction classification, opcode/timing decoders, SC, cycle flowchart and register-reference instructions.
-- Corrected handwritten skip-operation error: conditional skip increments PC, not AC.
-- Added CMA worked example 9257h -> 6DA8h.
-
-## 2026-12-21 — Checkpoint 01.5
-- Extracted MRG pp.17–20: bus selection, Load, memory Read/Write and ALU controls.
-- Recorded width-checked PC <- TR(0–11); flagged exchange example for verification.
-
-## 2026-12-21 — Checkpoint 01.4
-- Extracted MRG pp.1–12: common bus, Mano memory, final instruction format, four-stage cycle and Direct/Indirect.
-
-## 2026-12-21 — Checkpoint 01.3
-- Extracted MRG pp.13–16 and pp.37–48; recalculated Q4(b).
-- Corrected ADD carry behavior: E <- Cout, Cout=0 therefore E=0.
-- Separated generalized 32-bit and 10+30 examples from Mano Basic Computer.
+- Extracted MRG pp.21–36: Direct ADD, control table, instruction classes, decoders, SC, flowchart and Register-Reference instructions.
+- Corrected conditional skip behavior: PC increments, not AC.
 
 ## 2026-12-18 — Checkpoint 01.2
 - Verified GitHub repository and write access; initialized project documentation.
 
 ## Checkpoint 01.1
-- Inventoried six primary lecture sources; recorded hashes and scope; completed L05 concept-level intake.
+- Inventoried six primary lecture sources and recorded hashes/scope.
