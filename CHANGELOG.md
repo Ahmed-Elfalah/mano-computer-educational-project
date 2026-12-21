@@ -1,26 +1,29 @@
 # Changelog
 
+## 2026-12-21 — Checkpoint 01.6
+- Extracted MRG pp.21–36 into `MRG_Pages_21-36_Extraction.md`.
+- Documented worked Direct ADD (instruction 20 / operand 320), its microoperations and control table.
+- Recorded 7+12+6 instruction classification, 3:8 opcode decoder, 4:16 timing decoder and SC behavior.
+- Extracted instruction-cycle branch flowchart and Register-Reference instruction encodings.
+- Corrected handwritten Skip-operation errors: SPA/SNA/SZA/SZE increment PC, not AC.
+- Added CMA worked example: 9257h -> 6DA8h.
+- Updated project status and next steps. MRG pages 1–48 visually reviewed; pp.49–56 remain.
+
 ## 2026-12-21 — Checkpoint 01.5
-- Extracted MRG pp.17–20 into `MRG_Pages_17-20_Extraction.md`.
-- Documented bus select, register Load, Memory Read/Write and ALU controls as distinct control dimensions.
-- Recorded the 16-bit TR to 12-bit PC transfer as PC <- TR(0–11).
-- Flagged the exchange example for datapath/timing verification rather than generalizing a single-bus simultaneous-source assumption.
-- Updated project status, next steps and extraction count: 32/56 MRG pages visually reviewed (pp.1–20 and 37–48).
+- Extracted MRG pp.17–20: bus selection, Load, memory Read/Write and ALU controls.
+- Recorded width-checked PC <- TR(0–11).
+- Flagged exchange example for datapath/timing verification.
 
 ## 2026-12-21 — Checkpoint 01.4
-- Visually extracted MRG pp.1–12.
-- Recorded 2-bit bus / 8-register mux structure, Mano 4096×16 memory, final instruction format, four conceptual instruction-cycle stages, and Direct/Indirect behavior.
-- Flagged the preliminary 4-bit opcode sketch on p.7 as non-final.
+- Extracted MRG pp.1–12: common bus, Mano memory, final instruction format, four-stage cycle and Direct/Indirect.
 
 ## 2026-12-21 — Checkpoint 01.3
-- Registered the 56-page scanned supplemental source.
-- Extracted MRG pp.13–16 and pp.37–48; independently recalculated Q4(b).
+- Extracted MRG pp.13–16 and pp.37–48; recalculated Q4(b).
 - Corrected ADD carry behavior: E <- Cout, Cout=0 therefore E=0.
-- Separated generalized 32-bit and 10+30 datapaths from Mano Basic Computer.
+- Separated generalized 32-bit and 10+30 examples from Mano Basic Computer.
 
 ## 2026-12-18 — Checkpoint 01.2
-- Verified GitHub repository and write access; initialized documentation and source register.
+- Verified GitHub repository and write access; initialized project documentation.
 
-## Checkpoint 01.1 — local intake
-- Inventoried six replacement lecture sources (31 pages total); recorded hashes and scope.
-- Completed L05 concept-level extraction; other primary lectures pending.
+## Checkpoint 01.1
+- Inventoried six primary lecture sources; recorded hashes and scope; completed L05 concept-level intake.
