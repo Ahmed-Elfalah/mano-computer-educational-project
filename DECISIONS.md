@@ -8,11 +8,14 @@
 - Check source/destination bit widths and actual datapath for every transfer.
 - Do not mix generalized 32-bit / 18-bit-address examples or 10+30 datapaths with Mano Basic Computer.
 - Mano final format: I at bit 15, opcode at bits 14–12, lower field at bits 11–0.
-- The 25 instructions are 7 Memory-Reference (D0–D6), 12 Register-Reference (D7,I=0), and 6 I/O (D7,I=1).
+- The 25 hardware instructions are 7 Memory-Reference (D0–D6), 12 Register-Reference (D7,I=0), and 6 I/O (D7,I=1); ORG, END, HEX and DEC are assembler directives, not additional hardware instructions.
+- HLT is an executable halt instruction; END is an assembler directive marking source end.
 - Register-reference decode condition is r = D7 I' T3; I/O and Register-Reference operations execute at T3.
 - SC is a 4-bit sequence counter; a 4-to-16 decoder produces T0–T15; clear SC at instruction completion.
 - Skip instructions SPA/SNA/SZA/SZE increment PC when their conditions are true; they do not increment AC.
 - For ADD, E is assigned Cout, including when Cout=0. In Q4(b), 1235+0002=1237, so E becomes 0.
+- Subtraction can be programmed using two's complement: A-B = A + B' + 1, implemented using LDA, CMA, INC, ADD and STA.
+- XOR/XNOR can be expressed using AND and NOT via De Morgan; any assembly listing derived from this identity must be labelled as a teaching derivation, and CMA operates on all 16 AC bits.
 - Preserve the exam's four conceptual instruction-cycle phases and map detailed Mano timing states separately.
 - Keep source extraction, content design, technical verification, visual production and QA as staged checkpoints.
 - Do not claim original source PDFs are uploaded to the repository unless binary upload is confirmed.
