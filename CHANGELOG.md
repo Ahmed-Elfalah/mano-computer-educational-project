@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-21 — Checkpoint 02.0
+- Resumed primary lecture extraction after L07.
+- Searched the current Library for the two registered Lecture 8 PDFs (L08A and L08B); neither original PDF was returned.
+- Preserved both exact filenames and SHA-256 hashes from SOURCE_REGISTER.
+- Marked page-level extraction as blocked until the two source PDFs are reattached; explicitly avoided inventing page content from metadata.
+- Updated PROJECT_STATUS and NEXT_STEPS with the recovery requirement.
+
 ## 2026-12-21 — Checkpoint 01.9
 - Extracted primary L07 Instruction Cycle lecture (7/7 pages) into `L07_Instruction_Cycle_Extraction.md`.
 - Recorded four conceptual phases, register roles, Direct/Indirect addressing and access-count distinction.
@@ -14,10 +21,3 @@
 ## 2026-12-21 — Checkpoint 01.7
 - Completed MRG supplemental extraction (56/56 pages).
 - Added Assembly program structure, directives, HLT vs END, arithmetic and Boolean examples.
-
-## 2026-12-21 — Checkpoint 01.6
-- Extracted MRG pp.21–36: instruction classes, decoder/timing, flowchart and Register-Reference instructions.
-- Corrected conditional skip behavior: PC increments, not AC.
-
-## 2026-12-18 — Checkpoint 01.2
-- Verified GitHub repository and write access; initialized project documentation.
